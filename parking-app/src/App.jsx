@@ -41,7 +41,7 @@ function App() {
   return (
     <div className="app-container">
       <header className="app-header">
-        <h1>🚗 FindMyCar</h1>
+        <h1>🚗 BusacaTuCoche</h1>
       </header>
 
       <Mapparking parkingPos={parking || tempPos} setTempPos={!parking ? setTempPos : null} />
@@ -49,7 +49,7 @@ function App() {
       <main className="app-content">
         {!parking ? (
           <div className="setup">
-            <p>{tempPos ? "📍 Ubicación seleccionada" : "👆 Toca el mapa para marcar el coche"}</p>
+            <p>{tempPos ? "-Ubicacion seleccionada-" : "👆 Toca el mapa para marcar el coche"}</p>
             <button className="btn-action btn-park" onClick={handleSave} disabled={!tempPos}>
               CONFIRMAR APARCAMIENTO
             </button>
